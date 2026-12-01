@@ -73,7 +73,7 @@ HTML_TEMPLATE = """
     <div class="card">
         <div class="badge">● LIVE ON CLOUD</div>
         <h1>Xin chào, {{ student_name }}!</h1>
-        <p class="subtitle"oki nha.</p>
+        <p class="subtitle"lâu quá lâu quá.</p>
         
         <div class="metrics">
             <div class="metric-row">
